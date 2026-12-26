@@ -1,0 +1,86 @@
+{
+	"windowPositionSettings": [
+		{
+			"windowName": "SessionStats",
+			"position":
+			{
+				"x": 0,
+				"y": 0
+			}
+		},
+		{
+			"windowName": "SensitivityRandomizer",
+			"position":
+			{
+				"x": 308,
+				"y": 32
+			}
+		},
+		{
+			"windowName": "ScenarioTitle",
+			"position":
+			{
+				"x": 914.5,
+				"y": 0.5
+			}
+		},
+		{
+			"windowName": "ChallengeTimer",
+			"position":
+			{
+				"x": 939,
+				"y": 19
+			}
+		},
+		{
+			"windowName": "Clock",
+			"position":
+			{
+				"x": 136,
+				"y": 1
+			}
+		},
+		{
+			"windowName": "FPS",
+			"position":
+			{
+				"x": 112,
+				"y": 33
+			}
+		},
+		{
+			"windowName": "ScoreProgressBar",
+			"position":
+			{
+				"x": 179,
+				"y": 9
+			}
+		}
+	],
+	"windowScaleSettings": [
+		{
+			"windowName": "ChallengeTimer",
+			"scale": 0.28103217482566833
+		},
+		{
+			"windowName": "ScenarioTitle",
+			"scale": 0.45294904708862305
+		},
+		{
+			"windowName": "SessionStats",
+			"scale": 0.51515275239944458
+		},
+		{
+			"windowName": "Clock",
+			"scale": 0.53787875175476074
+		},
+		{
+			"windowName": "FPS",
+			"scale": 0.53383457660675049
+		},
+		{
+			"windowName": "ScoreProgressBar",
+			"scale": 0.77906978130340576
+		}
+	]
+}

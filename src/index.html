@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>Aim Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#eeeaf5;background:#131219;font:15px "Segoe UI Variable","Segoe UI",sans-serif;user-select:none;--p:#d1bbff;--g:#b7efce;--muted:#c7c1d1;--panel:#23212c}button,input{font:inherit;color:inherit}button{border:none;cursor:pointer;background:none;font-weight:600;display:inline-flex;justify-content:center;align-items:center;gap:9px;border-radius:100px;padding:13px 22px;transition:background .16s,filter .16s,transform .15s}button:hover{background:#ffffff12;filter:brightness(1.09)}button:active{transform:scale(.97)}button:focus-visible,input:focus-visible{outline:2px solid var(--p);outline-offset:2px}button:disabled{opacity:.5;pointer-events:none}
+svg.icon{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+header{height:84px;display:flex;align-items:center;padding:0 3%;gap:12px;border-bottom:1px solid #ffffff13;justify-content:space-between}
+.brand{font-size:21px;font-weight:650;letter-spacing:-.7px;display:flex;align-items:center;gap:10px;white-space:nowrap}.logo{color:#36205b;background:var(--p);border-radius:16px;display:grid;place-items:center;width:42px;height:42px}.logo .icon{width:28px;height:28px}
+nav{display:flex;gap:4px}nav button{color:var(--muted);font-size:14px;padding:12px 17px}nav .selected{background:#4d3d65;color:#f1e5ff}
+#count{background:#cbb4f9;color:#362358;border-radius:24px;padding:1px 7px;font-size:12px}
+#extra{width:44px;height:44px;padding:0;color:var(--p);background:#292633}
+main{width:92%;max-width:1120px;margin:0 auto 34px}
+h1,h2,p{margin:0}h1{font-size:clamp(28px,3vw,36px);font-weight:500;letter-spacing:-.8px}
+.top{display:flex;align-items:center;justify-content:space-between;margin:28px 0 22px}
+.primary{color:#36185d;background:var(--p);padding:15px 26px}.primary:hover{background:#dbc9ff}.secondary{background:#46385b;color:#edddff}.secondary:hover{background:#574472}
+.hero{position:relative;overflow:hidden;border-radius:32px;background:linear-gradient(112deg,#302541 28%,#4a3675);padding:32px 38px}
+.art{position:absolute;height:100%;right:0;top:0;width:48%;pointer-events:none}
+.kicker{font-weight:600;color:#d9c4ff;letter-spacing:1.7px;font-size:12px}
+.hero h2{font-size:62px;letter-spacing:-2px;line-height:1.1;margin:8px 0 10px;font-weight:600}
+.hero p{color:#e0d7ef;line-height:1.5;margin:0 0 24px;font-size:16px}
+.row{background:var(--panel);display:flex;align-items:center;gap:16px;padding:20px 24px;border-radius:24px;margin-top:14px}
+.round{display:grid;place-items:center;flex:none;width:46px;height:46px;border-radius:50%;background:#413551;color:#d8bfff}.green{color:var(--g);background:#253e36}
+.row>div{flex:1;min-width:0}.row h2{font-size:17px;font-weight:550}.row p{font-size:14px;color:var(--muted);white-space:nowrap;text-overflow:ellipsis;overflow:hidden;margin-top:5px;user-select:text}
+.text{color:var(--p);padding:12px 14px;font-size:14px}.hint{display:flex;align-items:center;color:#ffddac;font-size:14px;gap:10px;margin:20px 8px;line-height:1.45}
+[hidden]{display:none!important}.catalog{overflow:hidden}
+#notice{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#d6f8e3;color:#193625;font-weight:600;padding:15px 22px;border-radius:18px;max-width:90%;width:max-content;overflow-wrap:anywhere;box-shadow:0 6px 24px #0005;z-index:5;cursor:pointer}
+.catalog #notice{bottom:13px;max-height:58px;overflow:auto}
+#notice.error{background:#ffdbd6;color:#63170c}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(245px,1fr));gap:16px}
+article{background:var(--panel);border-radius:24px;padding:10px;min-width:0}
+article h2{font-size:18px;font-weight:600;margin:14px 10px;overflow-wrap:anywhere}
+article button{width:100%}.scene{border-radius:17px;height:146px;position:relative;overflow:hidden;display:grid;place-items:center;background:linear-gradient(var(--wall) 72%,var(--floor) 72%)}
+.scene:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#ffffff10 1px,transparent 1px),linear-gradient(#ffffff10 1px,transparent 1px);background-size:35px 35px}
+.scene:after{content:"";width:28px;height:28px;border-radius:50%;background:var(--enemy);box-shadow:45px -17px var(--enemy),-52px 7px var(--enemy);position:relative}
+.scene span{position:absolute;top:10px;left:10px;font-size:12px;font-weight:600;background:var(--g);color:#163d30;border-radius:20px;padding:4px 10px}
+#empty{text-align:center;background:var(--panel);border-radius:32px;padding:60px 20px}#empty .round{margin:0 auto 22px;width:76px;height:76px}#empty .icon{width:36px;height:36px}#empty p{color:var(--muted);line-height:1.6;margin:12px auto 24px}#empty h2{font-weight:500}
+@media(max-width:980px){nav button{padding:12px 11px;font-size:13px}.brand{font-size:18px}.hero p{font-size:15px}}
+@media(max-height:700px){.hero{padding:16px 30px}.hero h2{font-size:48px}main{margin-bottom:10px}.top{margin:12px 0}.hint{margin:10px 8px}.row{padding:14px 20px;margin-top:10px}.hero p{margin-bottom:16px}.hint{margin:14px 8px}}
+</style>
+<body>
+<header><div class="brand"><span class="logo" data-i="aim"></span>Aim Studio</div>
+<nav><button class="selected" data-tab="home" data-i="tune">Быстрая настройка</button><button data-tab="catalog" data-i="world">Каталог Yanori</button><button data-tab="library" data-i="down">Скачанные темы <span id="count">0</span></button></nav>
+<button id="extra" aria-label="Резервные копии" title="Открыть резервные копии" data-i="history"></button></header>
+<main id="home">
+<div class="top"><h1>Быстрая настройка</h1><button class="text" data-tab="library" data-i="paint" id="active" hidden></button></div>
+<section class="hero">
+<svg class="art" viewBox="0 0 460 284" xmlns="http://www.w3.org/2000/svg">
+<defs><radialGradient id="sphere" cx=".28" cy=".2" r=".82"><stop stop-color="#fff"/><stop offset=".35" stop-color="#e4d1ff"/><stop offset=".85" stop-color="#a378ee"/><stop offset="1" stop-color="#8457d1"/></radialGradient><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#dcc7ff" opacity=".22"/></pattern></defs>
+<path fill="url(#dots)" d="M56 0H460V284H56z"/>
+<g transform="translate(238 140) rotate(-23)" stroke="#d4b8ff" fill="none">
+<ellipse rx="228" ry="76" opacity=".55"/><ellipse rx="180" ry="105" opacity=".3"/><circle r="135" opacity=".24"/>
+<circle cx="-165" cy="-55" r="23" fill="url(#sphere)" stroke="none"/><circle cx="148" cy="54" r="32" fill="url(#sphere)" stroke="none"/>
+<circle cx="184" cy="-45" r="7" fill="#b9f4d8" stroke="none"/></g>
+<circle cx="238" cy="140" r="88" fill="#291b47"/><circle cx="238" cy="140" r="56" fill="url(#sphere)"/>
+<g stroke="#bafbd5" fill="none" stroke-width="4" stroke-linecap="round"><circle cx="238" cy="140" r="76"/><path d="M238 45v32m0 126v32M143 140h32m126 0h32"/></g>
+<path fill="#34204d" d="M235 125h6v12h12v6h-12v12h-6v-12h-12v-6h12z"/>
+<path fill="#baffdd" d="M94 181q1 23 23 24-22 1-23 23-1-22-23-23 22-1 23-24M369 50q1 16 16 17-15 1-16 16-1-15-16-16 15-1 16-17"/>
+</svg>
+<div class="kicker">КОМПЛЕКТ ДЛЯ KOVAAK’S</div><h2>143AC</h2>
+<p>176 тем, 641 звук и 6 файлов настроек.<br>Всё уже внутри приложения.</p>
+<button class="primary" id="install" data-i="swap">Заменить</button>
+</section>
+<div class="hint" data-i="info">Закрой игру перед заменой. Комплект изменит чувствительность и FOV.</div>
+<div class="row"><span class="round" data-i="folder"></span><div><h2>Папка игры</h2><p id="path">Поиск в библиотеках Steam…</p></div><button id="choose" class="secondary">Выбрать</button></div>
+<div class="row"><span class="round green" data-i="shield"></span><div><h2>Резервные копии</h2><p>Перед каждой заменой сохраняем исходные файлы.</p></div><button class="text" id="backup" data-i="open">Открыть папку</button></div>
+</main>
+<main id="library" hidden>
+<div class="top"><h1>Скачанные темы</h1><button class="secondary" id="import" data-i="add">Импорт JSON</button></div>
+<div id="empty"><span class="round" data-i="paint"></span><h2>Здесь появятся твои темы</h2><p>Скачай одну тему в каталоге Yanori или добавь файл JSON.<br>Темы из комплекта 143AC хранятся отдельно в игре.</p><button class="primary" data-tab="catalog">Открыть каталог</button></div>
+<section id="grid"></section>
+<div class="hint" id="help" data-i="info" hidden>Закрой игру перед применением. Цвета на карточках показаны схематично.</div>
+</main>
+<div id="notice" role="status" hidden></div>
+<script>
+const $=s=>document.querySelector(s), send=s=>window.ipc.postMessage(s)
+const paths={aim:'M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0M12 1v5m0 12v5M1 12h5m12 0h5M10 12a2 2 0 1 0 4 0 2 2 0 1 0-4 0',tune:'M3 6h5m4 0h9M3 12h10m4 0h4M3 18h3m4 0h11M8 4v4m9 2v4M7 16v4',world:'M2 12a10 10 0 1 0 20 0 10 10 0 1 0-20 0M2 12h20M12 2q-9 10 0 20 9-10 0-20',down:'M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4',history:'M3 11a9 9 0 1 1 2 7M3 5v6h6M12 7v6l4 2',folder:'M2 5h8l2 3h10v12H2z',paint:'M12 21a9 9 0 1 1 9-9q0 4-5 4h-3q-2 0 0 3t-1 2M7 11h.5M11 7h.5M16 9h.5',info:'M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0M12 11v5m0-9v.4',swap:'M3 8h17l-4-4M21 16H4l4 4',shield:'M12 2l9 4q0 13-9 16Q3 19 3 6zM8 12l3 3 5-6',open:'M13 3h8v8M21 3 10 14M9 5H3v16h16v-6',add:'M12 4v16M4 12h16',reload:'M20 9a9 9 0 1 0 0 7M20 3v6h-6'}
+const icon=k=>'<svg class="icon" viewBox="0 0 24 24"><path d="'+paths[k]+'"/></svg>'
+document.querySelectorAll('[data-i]').forEach(x=>x.insertAdjacentHTML('afterbegin',icon(x.dataset.i)))
+let tab='home',timer
+function go(t){
+ tab=t;document.body.classList.toggle('catalog',t==='catalog')
+ for(const id of ['home','library'])$('#'+id).hidden=t!==id
+ document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('selected',x.dataset.tab===t))
+ $('#extra').innerHTML=icon(t==='catalog'?'reload':'history')
+ $('#extra').title=$('#extra').ariaLabel=t==='catalog'?'Заново открыть Yanori':'Открыть резервные копии'
+ $('#notice').hidden=true;window.scrollTo(0,0);send(t)
+}
+document.querySelectorAll('[data-tab]').forEach(x=>x.onclick=()=>go(x.dataset.tab))
+for(const id of ["choose","backup","install","import"])$('#'+id).onclick=()=>send(id)
+$('#extra').onclick=()=>send(tab==='catalog'?'reload':'backup')
+$('#notice').onclick=()=>$('#notice').hidden=true
+function color(c){return 'rgb('+['x','y','z'].map(k=>Math.round(Math.pow(Math.min(1,Math.max(0,c[k])),1/2.2)*255)).join(',')+')'}
+window.showState=s=>{
+ $('#count').textContent=s.items.length
+ $('#path').textContent=$('#path').title=s.game||'Укажи папку с FPSAimTrainer.exe'
+ $('#choose').textContent=s.game?'Изменить':'Выбрать'
+ $('#active').hidden=!s.active;$('#active').textContent=s.active?'Тема · '+s.active:''
+ $('#empty').hidden=!!s.items.length;$('#help').hidden=!s.items.length
+ $('#grid').replaceChildren()
+ for(const item of s.items){
+ const card=document.createElement('article')
+ card.innerHTML='<div class="scene"></div><h2></h2><button class="secondary">Применить тему</button>'
+ const scene=card.firstChild
+ ;['wall','floor','enemy'].forEach((v,i)=>scene.style.setProperty('--'+v,color(item.colors[i])))
+ if(s.active===item.name)scene.innerHTML='<span>Выбрана</span>'
+ card.querySelector('h2').textContent=item.name
+ card.querySelector('button').onclick=()=>send('apply:'+item.name)
+ $('#grid').append(card)
+ }
+ document.querySelectorAll('button').forEach(b=>b.disabled=s.busy)
+ const n=$('#notice')
+ if(s.message||s.busy){n.hidden=false;n.textContent=s.busy?'Проверяем файлы и сохраняем копию…':s.message;n.classList.toggle('error',s.error);clearTimeout(timer);if(!s.busy)timer=setTimeout(()=>n.hidden=true,s.error?8500:4000)}
+}
+send('ready')
+</script>

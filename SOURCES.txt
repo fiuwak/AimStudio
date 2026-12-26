@@ -1,0 +1,30 @@
+﻿Aim Studio 1.5 • Источники материалов
+
+Встроенный комплект настроек и звуков 143AC предоставлен пользователем.
+Темы и звуки Yanori
+https://yanori.gg/kovaaks/themes
+https://yanori.gg/api/sounds-supabase?limit=200
+
+Открытые репозитории с темами, прицелами и звуками
+https://github.com/1234/kovaak-mattyow-settings
+https://github.com/KEIROFPS/Kovaaks
+https://github.com/dngphuu/kovaaks-settings
+https://github.com/p4tchen/Kovaaks-Theme-AmethystDusk
+https://github.com/p4tchen/Kovaaks-Theme-BloodMoon
+https://github.com/p4tchen/Kovaaks-Theme-Bubblegum
+https://github.com/p4tchen/Kovaaks-Theme-GoldenHour
+https://github.com/p4tchen/Kovaaks-Theme-JadeNight
+https://github.com/p4tchen/Kovaaks-Theme-Matcha
+https://github.com/p4tchen/Kovaaks-Theme-MidnightViolet
+https://github.com/p4tchen/Kovaaks-Theme-MoltenOrange
+https://github.com/p4tchen/Kovaaks-Theme-OliveGarden
+https://github.com/p4tchen/Kovaaks-Theme-StormyFrost
+https://github.com/p4tchen/Kovaaks-Theme-VoidRose
+https://github.com/southtowne/Kovaaks-Settings-Import
+
+Указан источник коллекции. Авторы отдельных работ могут отличаться от владельцев репозиториев. Права остаются у их авторов. Перед публикацией чужих материалов проверь условия авторов. Полные адреса отдельных файлов перечислены в community.json и catalog.json в архиве исходников. Каталоги содержат проверенную выборку открытых материалов. Закрытые группы и чаты в выборку не входят.
+
+Описание Glow Up разработчиками KovaaK’s
+https://store.steampowered.com/news/app/824270/view/3938951840895502525
+
+Превью прицелов составлены по видимым пикселям PNG из коллекций KEIROFPS, southtowne, 1234 и dngphuu. Данные в reticles.bin соответствуют порядку прицелов в community.json. Превью арен для разделов «Найдено в интернете» и «Скачанные» создаёт Aim Studio по параметрам JSON.

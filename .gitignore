@@ -1,0 +1,14 @@
+/target/
+/v110/
+*.exe
+*.dll
+*.pdb
+*.zip
+.env*
+*.key
+*.pem
+.idea/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db

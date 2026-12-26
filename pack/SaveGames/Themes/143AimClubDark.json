@@ -1,0 +1,110 @@
+{
+	"themeName": "143AimClubDark",
+	"wallMaterial": "MARBLE POLISHED",
+	"wallRoughness": 1,
+	"wallMetallic": 1,
+	"wallFullBright": 1,
+	"wallTint":
+	{
+		"x": 0.074213564395904541,
+		"y": 0.074213564395904541,
+		"z": 0.074213564395904541
+	},
+	"wallTextureScale": 1,
+	"floorMaterial": "BIANCA CARRARA MARBLE TILES",
+	"floorRoughness": 1,
+	"floorMetallic": 0,
+	"floorFullBright": 1,
+	"floorTint":
+	{
+		"x": 0.074213564395904541,
+		"y": 0.074213564395904541,
+		"z": 0.074213564395904541
+	},
+	"floorTextureScale": 1,
+	"ceilingMaterial": "BIANCA CARRARA MARBLE TILES",
+	"ceilingRoughness": 1,
+	"ceilingMetallic": 0,
+	"ceilingFullBright": 1,
+	"ceilingTint":
+	{
+		"x": 0.074213564395904541,
+		"y": 0.074213564395904541,
+		"z": 0.074213564395904541
+	},
+	"ceilingTextureScale": 1,
+	"rampMaterial": "ZIARAT MARBLE TILES",
+	"rampRoughness": 1,
+	"rampMetallic": 0.43000000715255737,
+	"rampFullBright": 1,
+	"rampTint":
+	{
+		"x": 0.074213564395904541,
+		"y": 0.074213564395904541,
+		"z": 0.074213564395904541
+	},
+	"rampTextureScale": 1,
+	"overrideEnemyHeadColor": true,
+	"overrideEnemyBodyColor": true,
+	"setEnemyBodyColorAsAttackColor": false,
+	"enemyColorRoughness": 0.79521274566650391,
+	"enemyColorMetallic": 0.80053192377090454,
+	"enemyColorFullBright": 1,
+	"enemyHeadColor":
+	{
+		"x": 1,
+		"y": 1,
+		"z": 1
+	},
+	"enemyHeadColorOnHit":
+	{
+		"x": 1,
+		"y": 1,
+		"z": 1
+	},
+	"enemyHeadColorOnLookAt":
+	{
+		"x": 1,
+		"y": 1,
+		"z": 0
+	},
+	"enemyBodyColor":
+	{
+		"x": 1,
+		"y": 1,
+		"z": 1
+	},
+	"enemyBodyColorOnHit":
+	{
+		"x": 1,
+		"y": 1,
+		"z": 1
+	},
+	"enemyBodyColorOnLookAt":
+	{
+		"x": 1,
+		"y": 1,
+		"z": 0
+	},
+	"changeEnemyColorOnHit": false,
+	"changeEnemyColorOnLookAt": false,
+	"teamGlowUpHead": 1,
+	"teamGlowUpBody": 1,
+	"enemyGlowUpHead": 7.429999828338623,
+	"enemyGlowUpBody": 7.429999828338623,
+	"enemyGlowUpHeadOnHit": 1,
+	"enemyGlowUpBodyOnHit": 1,
+	"enemyGlowUpHeadOnLookAt": 1,
+	"enemyGlowUpBodyOnLookAt": 1,
+	"skyPresetId": 4,
+	"cloudCoverId": 0,
+	"solidSkyColor": false,
+	"sunVisible": true,
+	"skyColor":
+	{
+		"b": 86,
+		"g": 13,
+		"r": 24,
+		"a": 255
+	}
+}

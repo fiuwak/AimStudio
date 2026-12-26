@@ -1,0 +1,110 @@
+{
+	"themeName": "143AimClubLight",
+	"wallMaterial": "MARBLE POLISHED",
+	"wallRoughness": 1,
+	"wallMetallic": 1,
+	"wallFullBright": 1,
+	"wallTint":
+	{
+		"x": 0.27467730641365051,
+		"y": 0.27467730641365051,
+		"z": 0.27467730641365051
+	},
+	"wallTextureScale": 1,
+	"floorMaterial": "BIANCA CARRARA MARBLE TILES",
+	"floorRoughness": 1,
+	"floorMetallic": 0,
+	"floorFullBright": 1,
+	"floorTint":
+	{
+		"x": 0.27467730641365051,
+		"y": 0.27467730641365051,
+		"z": 0.27467730641365051
+	},
+	"floorTextureScale": 1,
+	"ceilingMaterial": "BIANCA CARRARA MARBLE TILES",
+	"ceilingRoughness": 1,
+	"ceilingMetallic": 0,
+	"ceilingFullBright": 1,
+	"ceilingTint":
+	{
+		"x": 0.27467730641365051,
+		"y": 0.27467730641365051,
+		"z": 0.27467730641365051
+	},
+	"ceilingTextureScale": 1,
+	"rampMaterial": "ZIARAT MARBLE TILES",
+	"rampRoughness": 1,
+	"rampMetallic": 1,
+	"rampFullBright": 1,
+	"rampTint":
+	{
+		"x": 0.27467730641365051,
+		"y": 0.27467730641365051,
+		"z": 0.27467730641365051
+	},
+	"rampTextureScale": 1,
+	"overrideEnemyHeadColor": true,
+	"overrideEnemyBodyColor": true,
+	"setEnemyBodyColorAsAttackColor": false,
+	"enemyColorRoughness": 1,
+	"enemyColorMetallic": 1,
+	"enemyColorFullBright": 0.75797873735427856,
+	"enemyHeadColor":
+	{
+		"x": 0.0043914420530200005,
+		"y": 0.0043914420530200005,
+		"z": 0.0043914420530200005
+	},
+	"enemyHeadColorOnHit":
+	{
+		"x": 1,
+		"y": 1,
+		"z": 1
+	},
+	"enemyHeadColorOnLookAt":
+	{
+		"x": 1,
+		"y": 1,
+		"z": 0
+	},
+	"enemyBodyColor":
+	{
+		"x": 0.0043914420530200005,
+		"y": 0.0043914420530200005,
+		"z": 0.0043914420530200005
+	},
+	"enemyBodyColorOnHit":
+	{
+		"x": 1,
+		"y": 1,
+		"z": 1
+	},
+	"enemyBodyColorOnLookAt":
+	{
+		"x": 1,
+		"y": 1,
+		"z": 0
+	},
+	"changeEnemyColorOnHit": false,
+	"changeEnemyColorOnLookAt": false,
+	"teamGlowUpHead": 1,
+	"teamGlowUpBody": 1,
+	"enemyGlowUpHead": 7.429999828338623,
+	"enemyGlowUpBody": 1,
+	"enemyGlowUpHeadOnHit": 1,
+	"enemyGlowUpBodyOnHit": 1,
+	"enemyGlowUpHeadOnLookAt": 1,
+	"enemyGlowUpBodyOnLookAt": 1,
+	"skyPresetId": 0,
+	"cloudCoverId": 0,
+	"solidSkyColor": true,
+	"sunVisible": true,
+	"skyColor":
+	{
+		"b": 231,
+		"g": 191,
+		"r": 200,
+		"a": 255
+	}
+}

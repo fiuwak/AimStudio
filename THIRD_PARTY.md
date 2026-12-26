@@ -1,0 +1,160 @@
+# Aim Studio 1.10 — сторонние компоненты
+
+Список Cargo для Windows x64 GNU, включая сборочные зависимости. Тексты из пакетов находятся в licenses/. См. также fonts/LICENSE.txt (Noto Sans), audio-notices.txt (аудиокодеки), SOURCES.txt (исторический список), catalog.json и community.json (источники ресурсов). Лицензии кода не распространяются автоматически на чужие материалы.
+
+- adler2-2.0.1 — 0BSD OR MIT OR Apache-2.0
+- anyhow-1.0.105 — MIT OR Apache-2.0
+- aotuv_lancer_vorbis_sys-0.1.6 — BSD-3-Clause
+- arrayref-0.3.9 — BSD-2-Clause
+- arrayvec-0.7.9 — MIT OR Apache-2.0
+- autocfg-1.5.2 — Apache-2.0 OR MIT
+- base64-0.22.1 — MIT OR Apache-2.0
+- bitflags-1.3.2 — MIT/Apache-2.0
+- bitflags-2.13.2 — MIT OR Apache-2.0
+- bytemuck-1.25.2 — Zlib OR Apache-2.0 OR MIT
+- byteorder-1.5.1 — Unlicense OR MIT
+- byteorder-lite-0.1.0 — Unlicense OR MIT
+- cc-1.15.0 — MIT OR Apache-2.0
+- cfg-if-1.0.5 — MIT OR Apache-2.0
+- core_maths-0.1.1 — MIT
+- crc32fast-1.5.6 — MIT OR Apache-2.0
+- crossbeam-channel-0.5.17 — MIT OR Apache-2.0
+- crossbeam-utils-0.8.23 — MIT OR Apache-2.0
+- data-url-0.3.2 — MIT OR Apache-2.0
+- displaydoc-0.2.7 — MIT OR Apache-2.0
+- dpi-0.1.2 — Apache-2.0 AND MIT
+- equivalent-1.0.3 — Apache-2.0 OR MIT
+- errno-0.3.15 — MIT OR Apache-2.0
+- euclid-0.22.14 — MIT OR Apache-2.0
+- fdeflate-0.3.7 — MIT OR Apache-2.0
+- find-msvc-tools-0.1.18 — MIT OR Apache-2.0
+- flate2-1.1.11 — MIT OR Apache-2.0
+- float-cmp-0.9.0 — MIT
+- foldhash-0.2.0 — Zlib
+- fontdb-0.23.0 — MIT
+- form_urlencoded-1.2.3 — MIT OR Apache-2.0
+- getrandom-0.2.17 — MIT OR Apache-2.0
+- hashbrown-0.17.2 — MIT OR Apache-2.0
+- icu_collections-2.4.0 — Unicode-3.0
+- icu_locale_core-2.4.0 — Unicode-3.0
+- icu_normalizer-2.4.0 — Unicode-3.0
+- icu_normalizer_data-2.4.0 — Unicode-3.0
+- icu_properties-2.4.0 — Unicode-3.0
+- icu_properties_data-2.4.0 — Unicode-3.0
+- icu_provider-2.4.0 — Unicode-3.0
+- idna-1.1.0 — MIT OR Apache-2.0
+- idna_adapter-1.2.2 — Apache-2.0 OR MIT
+- image-webp-0.2.5 — MIT OR Apache-2.0
+- imagesize-0.13.0 — MIT
+- indexmap-2.15.0 — Apache-2.0 OR MIT
+- itoa-1.0.19 — MIT OR Apache-2.0
+- kurbo-0.11.3 — Apache-2.0 OR MIT
+- lewton-0.10.2 — MIT OR Apache-2.0
+- libc-0.2.192 — MIT OR Apache-2.0
+- libm-0.2.16 — MIT
+- litemap-0.8.3 — Unicode-3.0
+- lock_api-0.4.14 — MIT OR Apache-2.0
+- log-0.4.35 — MIT OR Apache-2.0
+- memchr-2.8.4 — Unlicense OR MIT
+- miniz_oxide-0.8.9 — MIT OR Zlib OR Apache-2.0
+- miniz_oxide-0.9.1 — MIT OR Zlib OR Apache-2.0
+- num-traits-0.2.19 — MIT OR Apache-2.0
+- ogg-0.8.0 — BSD-3-Clause
+- ogg_next_sys-0.1.5 — BSD-3-Clause
+- once_cell-1.21.4 — MIT OR Apache-2.0
+- parking_lot-0.12.5 — MIT OR Apache-2.0
+- parking_lot_core-0.9.12 — MIT OR Apache-2.0
+- percent-encoding-2.3.2 — MIT OR Apache-2.0
+- pico-args-0.5.0 — MIT
+- png-0.17.16 — MIT OR Apache-2.0
+- potential_utf-0.1.6 — Unicode-3.0
+- proc-macro2-1.0.107 — MIT OR Apache-2.0
+- quick-error-2.0.1 — MIT/Apache-2.0
+- quote-1.0.47 — MIT OR Apache-2.0
+- raw-window-handle-0.6.2 — MIT OR Apache-2.0 OR Zlib
+- resvg-0.45.1 — Apache-2.0 OR MIT
+- rfd-0.15.4 — MIT
+- rgb-0.8.53 — MIT
+- ring-0.17.14 — Apache-2.0 AND ISC
+- roxmltree-0.20.0 — MIT OR Apache-2.0
+- rustls-0.23.49 — Apache-2.0 OR ISC OR MIT
+- rustls-native-certs-0.7.3 — Apache-2.0 OR ISC OR MIT
+- rustls-pemfile-2.2.0 — Apache-2.0 OR ISC OR MIT
+- rustls-pki-types-1.16.0 — MIT OR Apache-2.0
+- rustls-webpki-0.103.17 — ISC
+- rustybuzz-0.20.1 — MIT
+- schannel-0.1.31 — MIT
+- scopeguard-1.2.0 — MIT OR Apache-2.0
+- serde-1.0.230 — MIT OR Apache-2.0
+- serde_core-1.0.230 — MIT OR Apache-2.0
+- serde_derive-1.0.230 — MIT OR Apache-2.0
+- serde_json-1.0.157 — MIT OR Apache-2.0
+- shlex-2.0.1 — MIT OR Apache-2.0
+- simd-adler32-0.3.10 — MIT
+- simplecss-0.2.2 — Apache-2.0 OR MIT
+- siphasher-1.0.5 — MIT OR Apache-2.0
+- slotmap-1.1.1 — Zlib
+- smallvec-1.16.7 — MIT OR Apache-2.0
+- stable_deref_trait-1.2.1 — MIT OR Apache-2.0
+- strict-num-0.1.1 — MIT
+- subtle-2.6.1 — BSD-3-Clause
+- svgtypes-0.15.3 — Apache-2.0 OR MIT
+- syn-2.0.119 — MIT OR Apache-2.0
+- syn-3.0.10 — MIT OR Apache-2.0
+- synstructure-0.14.0 — MIT
+- tao-0.34.8 — Apache-2.0
+- thiserror-2.0.21 — MIT OR Apache-2.0
+- thiserror-impl-2.0.21 — MIT OR Apache-2.0
+- tiny-skia-0.11.4 — BSD-3-Clause
+- tiny-skia-path-0.11.4 — BSD-3-Clause
+- tinystr-0.8.5 — Unicode-3.0
+- tinyvec-1.13.3 — Zlib OR Apache-2.0 OR MIT
+- ttf-parser-0.25.1 — MIT OR Apache-2.0
+- unicode-bidi-0.3.18 — MIT OR Apache-2.0
+- unicode-bidi-mirroring-0.4.0 — MIT/Apache-2.0
+- unicode-ccc-0.4.0 — MIT/Apache-2.0
+- unicode-ident-1.0.27 — (MIT OR Apache-2.0) AND Unicode-3.0
+- unicode-properties-0.1.5 — (MIT OR Apache-2.0) AND Unicode-3.0
+- unicode-script-0.5.9 — MIT OR Apache-2.0
+- unicode-segmentation-1.14.0 — MIT OR Apache-2.0
+- unicode-vo-0.1.0 — MIT/Apache-2.0
+- untrusted-0.9.0 — ISC
+- ureq-2.12.1 — MIT OR Apache-2.0
+- url-2.5.9 — MIT OR Apache-2.0
+- usvg-0.45.1 — Apache-2.0 OR MIT
+- utf8_iter-1.1.0 — Apache-2.0 OR MIT
+- utf_types-1.0.0 — Apache-2.0 OR MIT
+- version_check-0.9.5 — MIT/Apache-2.0
+- vorbis_rs-0.5.6 — BSD-3-Clause
+- webpki-roots-0.26.11 — CDLA-Permissive-2.0
+- webpki-roots-1.0.12 — CDLA-Permissive-2.0
+- windows-0.61.3 — MIT OR Apache-2.0
+- windows-collections-0.2.0 — MIT OR Apache-2.0
+- windows-core-0.61.2 — MIT OR Apache-2.0
+- windows-future-0.2.1 — MIT OR Apache-2.0
+- windows-implement-0.60.2 — MIT OR Apache-2.0
+- windows-interface-0.59.3 — MIT OR Apache-2.0
+- windows-link-0.1.3 — MIT OR Apache-2.0
+- windows-link-0.2.1 — MIT OR Apache-2.0
+- windows-numerics-0.2.0 — MIT OR Apache-2.0
+- windows-result-0.3.4 — MIT OR Apache-2.0
+- windows-strings-0.4.2 — MIT OR Apache-2.0
+- windows-sys-0.59.0 — MIT OR Apache-2.0
+- windows-sys-0.61.2 — MIT OR Apache-2.0
+- windows-targets-0.52.6 — MIT OR Apache-2.0
+- windows-threading-0.1.0 — MIT OR Apache-2.0
+- windows-version-0.1.7 — MIT OR Apache-2.0
+- windows_x86_64_gnu-0.52.6 — MIT OR Apache-2.0
+- winreg-0.55.0 — MIT
+- writeable-0.6.4 — Unicode-3.0
+- xmlwriter-0.1.0 — MIT
+- yoke-0.8.4 — Unicode-3.0
+- yoke-derive-0.8.4 — Unicode-3.0
+- zerofrom-0.1.8 — Unicode-3.0
+- zerofrom-derive-0.1.8 — Unicode-3.0
+- zeroize-1.9.2 — Apache-2.0 OR MIT
+- zerotrie-0.2.5 — Unicode-3.0
+- zerovec-0.11.9 — Unicode-3.0
+- zerovec-derive-0.11.7 — Unicode-3.0
+- zlib-rs-0.6.10 — Zlib
+- zmij-1.0.23 — MIT

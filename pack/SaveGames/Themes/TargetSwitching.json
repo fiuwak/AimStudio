@@ -1,0 +1,52 @@
+{
+	"themeName": "TargetSwitching",
+	"wallMaterial": "DRYWALL",
+	"wallRoughness": 0.87999999523162842,
+	"wallMetallic": 1,
+	"wallFullBright": 0.6600000262260437,
+	"wallTint":
+	{
+		"x": 0.21952620148658752,
+		"y": 0.21952620148658752,
+		"z": 0.26225066184997559
+	},
+	"floorMaterial": "DRYWALL",
+	"floorRoughness": 1,
+	"floorMetallic": 1,
+	"floorFullBright": 0.33000001311302185,
+	"floorTint":
+	{
+		"x": 0.21952620148658752,
+		"y": 0.21952620148658752,
+		"z": 0.27467730641365051
+	},
+	"overrideEnemyHeadColor": true,
+	"overrideEnemyBodyColor": true,
+	"setEnemyBodyColorAsAttackColor": false,
+	"enemyColorRoughness": 0.44999998807907104,
+	"enemyColorMetallic": 1,
+	"enemyColorFullBright": 0.70999997854232788,
+	"enemyHeadColor":
+	{
+		"x": 1,
+		"y": 0.72699999809265137,
+		"z": 0
+	},
+	"enemyBodyColor":
+	{
+		"x": 0,
+		"y": 1,
+		"z": 0
+	},
+	"skyPresetId": 1,
+	"cloudCoverId": 3,
+	"solidSkyColor": false,
+	"sunVisible": true,
+	"skyColor":
+	{
+		"b": 239,
+		"g": 223,
+		"r": 229,
+		"a": 255
+	}
+}

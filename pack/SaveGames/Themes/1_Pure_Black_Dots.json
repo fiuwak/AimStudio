@@ -1,0 +1,88 @@
+{
+	"themeName": "1_Pure Black Dots",
+	"wallMaterial": "PURE COLOR",
+	"wallRoughness": 1,
+	"wallMetallic": 0,
+	"wallFullBright": 1,
+	"wallTint":
+	{
+		"x": 0.14126329123973846,
+		"y": 0.14126329123973846,
+		"z": 0.14126329123973846
+	},
+	"wallTextureScale": 1,
+	"floorMaterial": "PURE COLOR",
+	"floorRoughness": 1,
+	"floorMetallic": 1,
+	"floorFullBright": 1,
+	"floorTint":
+	{
+		"x": 0.12743768095970154,
+		"y": 0.12743768095970154,
+		"z": 0.12743768095970154
+	},
+	"floorTextureScale": 1,
+	"overrideEnemyHeadColor": true,
+	"overrideEnemyBodyColor": true,
+	"setEnemyBodyColorAsAttackColor": false,
+	"enemyColorRoughness": 0.62999999523162842,
+	"enemyColorMetallic": 1,
+	"enemyColorFullBright": 1,
+	"enemyHeadColor":
+	{
+		"x": 0,
+		"y": 0,
+		"z": 0
+	},
+	"enemyHeadColorOnHit":
+	{
+		"x": 1.1730720561597963e-13,
+		"y": 0,
+		"z": 1.4012984643248171e-45
+	},
+	"enemyHeadColorOnLookAt":
+	{
+		"x": 5.6051938572992683e-45,
+		"y": 2.1163118187148694e-16,
+		"z": 0
+	},
+	"enemyBodyColor":
+	{
+		"x": 0,
+		"y": 0,
+		"z": 0
+	},
+	"enemyBodyColorOnHit":
+	{
+		"x": 0,
+		"y": 2.1163097011325013e-16,
+		"z": 0
+	},
+	"enemyBodyColorOnLookAt":
+	{
+		"x": 254358.046875,
+		"y": 4.5903735094352358e-41,
+		"z": 343028.5
+	},
+	"changeEnemyColorOnHit": false,
+	"changeEnemyColorOnLookAt": false,
+	"teamGlowUpHead": 0,
+	"teamGlowUpBody": 0,
+	"enemyGlowUpHead": 0,
+	"enemyGlowUpBody": 0,
+	"enemyGlowUpHeadOnHit": 0,
+	"enemyGlowUpBodyOnHit": 0,
+	"enemyGlowUpHeadOnLookAt": 0,
+	"enemyGlowUpBodyOnLookAt": 0,
+	"skyPresetId": 0,
+	"cloudCoverId": 0,
+	"solidSkyColor": true,
+	"sunVisible": false,
+	"skyColor":
+	{
+		"b": 80,
+		"g": 80,
+		"r": 80,
+		"a": 255
+	}
+}
